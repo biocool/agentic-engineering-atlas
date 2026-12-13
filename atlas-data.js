@@ -463,6 +463,131 @@ window.ATLAS_DATA = Object.freeze({
           "Only A passes this illustrative gate. Expand the eval before any production rollout."
         ]
       ]
+    ],
+    [
+      "Two sources disagree about the deadline",
+      [
+        [
+          "Read cached snapshot",
+          "Notice v1: courier pickup at 2:00 PM.",
+          "A cached notice is a clue, not necessarily the latest rule."
+        ],
+        [
+          "Read the signed amendment",
+          "Notice v2: 11:00 AM; signed at 8:45 AM; says it supersedes v1.",
+          "The higher-authority, newer source explicitly settles this conflict."
+        ],
+        [
+          "Check the identifier",
+          "Both notices say order 0042; scheduling form still says 2:00 PM.",
+          "The form is now the obstacle. The disagreement is unlikely to be about two orders."
+        ],
+        [
+          "Abstain from the write",
+          "Bookings created: 0; draft records 11:00 AM and flags the stale form.",
+          "An agent should surface the corrected deadline without making a booking it cannot verify."
+        ]
+      ]
+    ],
+    [
+      "Keep a stock check read-only",
+      [
+        [
+          "Define the request",
+          "Task: count blue notebooks on shelf B. Allowed actions: read inventory only.",
+          "The user asked for information, not inventory changes."
+        ],
+        [
+          "Read and compare",
+          "Dashboard: 12; shelf scan: 10.",
+          "A two-unit discrepancy can be reported without deciding which number belongs in the ledger."
+        ],
+        [
+          "Gate the proposed adjustment",
+          "Proposed write: −2 units. Read-only role denies it; edits: 0.",
+          "The permissions boundary catches unwanted scope expansion even if the suggestion seems sensible."
+        ],
+        [
+          "Report the discrepancy",
+          "Expected 12, observed 10, difference −2; no records changed.",
+          "The reader has enough information to decide whether to authorize reconciliation."
+        ]
+      ]
+    ],
+    [
+      "Retry within a real budget",
+      [
+        [
+          "Set limits",
+          "Time limit: 9 s; cost cap: 6¢; each attempt costs 2¢ and can take up to 3 s.",
+          "Count failed attempts against both budgets."
+        ],
+        [
+          "Observe a failure",
+          "Attempt 1 times out after 3 s; spent 2¢. Wait 1 s.",
+          "A bounded wait avoids immediate repetition; the wait consumes time."
+        ],
+        [
+          "Try once more",
+          "Attempt 2 times out after 3 s; elapsed 7 s; total spent 4¢.",
+          "There is money for a third attempt but only 2 seconds of time."
+        ],
+        [
+          "Stop before starting",
+          "Attempt 3 needs up to 3 s; 7 + 3 = 10 > 9. Result: unavailable.",
+          "A retry must fit every remaining budget, not just the cheaper one."
+        ]
+      ]
+    ],
+    [
+      "Hand off without doing the same work twice",
+      [
+        [
+          "Identify the shared work",
+          "Task R-17 has 6 pages. A completed pages 1–4; B is available.",
+          "Task identity and completed range are more useful than “partly done.”"
+        ],
+        [
+          "Transfer the checkpoint",
+          "Checkpoint v4 includes page 4 and identifies page 5 as next.",
+          "B can resume from a clear boundary instead of starting over."
+        ],
+        [
+          "Grant one owner",
+          "B receives the claim for pages 5–6; A releases it.",
+          "A single active owner reduces concurrent edits or redundant work."
+        ],
+        [
+          "Reconcile the result",
+          "4 prior + 2 new = 6 pages complete; repeated pages: 0.",
+          "Check the completed range before telling the user the handoff succeeded."
+        ]
+      ]
+    ],
+    [
+      "Find the slow step from a trace",
+      [
+        [
+          "Define the symptom",
+          "A classroom inventory report takes 8.5 s; target ≤ 5 s.",
+          "Measure end-to-end latency rather than relying on an impression."
+        ],
+        [
+          "Trace sequential stages",
+          "Read: 0.4 s; format: 7.8 s; render preview: 0.3 s.",
+          "One trace points to formatting, which accounts for about 92% of elapsed time."
+        ],
+        [
+          "Compare what changed",
+          "Formatter recorded 30 passes through the same rows; expected one.",
+          "A per-stage count explains the slowdown better than total time alone."
+        ],
+        [
+          "Run a controlled retest",
+          "Following a one-pass revision: 0.4 + 1.1 + 0.3 = 1.8 s; 120/120 rows still present.",
+          "Recheck both performance and output completeness after the change."
+        ]
+      ]
     ]
   ],
   "industry": [

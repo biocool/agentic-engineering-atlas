@@ -4,7 +4,7 @@ An independent, interactive guide to the engineering of reliable LLM agents.
 
 - **Eight LLM foundations:** a short bridge from Transformer and GPT to instruction following, retrieval, and conversational interfaces.
 - **Three timeline tracks:** engineering (25 milestones), industry news (22 milestones), and world & culture (9 contemporaneous events). Filter by year or track, search across all tracks, and open an entry for its primary source. The world lane provides context, not a claim of causation.
-- **Field guide and four worked labs:** browser-only exercises on a tool loop, a timed-out write, approval, and repeat-run evaluation.
+- **Field guide and nine worked labs:** browser-only exercises on a tool loop, a timed-out write, approval, repeat-run evaluation, source conflict, least privilege, retry budgets, handoffs, and observability.
 
 ## Run locally
 
