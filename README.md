@@ -3,8 +3,8 @@
 An independent, interactive guide to the engineering of reliable LLM agents.
 
 - **Eight LLM foundations:** a short bridge from Transformer and GPT to instruction following, retrieval, and conversational interfaces.
-- **Agentic engineering history:** a searchable timeline from early tool-use papers to execution harnesses, interoperability, evaluation, and safety controls. Each entry links to a primary source and separates claims from limitations.
-- **Field guide and worked labs:** architecture decisions and browser-only exercises on a tool loop, a timed-out write, a changed approval, and end-state evaluation.
+- **Three timeline tracks:** engineering (25 milestones), industry news (22 milestones), and world & culture (9 contemporaneous events). Filter by year or track, search across all tracks, and open an entry for its primary source. The world lane provides context, not a claim of causation.
+- **Field guide and four worked labs:** browser-only exercises on a tool loop, a timed-out write, approval, and repeat-run evaluation.
 
 ## Run locally
 

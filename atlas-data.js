@@ -464,5 +464,270 @@ window.ATLAS_DATA = Object.freeze({
         ]
       ]
     ]
+  ],
+  "industry": [
+    [
+      "hugging-face-founded",
+      "2016",
+      "Hugging Face starts as a chatbot company",
+      "Clément Delangue, Julien Chaumond, and Thomas Wolf started Hugging Face around a conversational product, not a foundation-model hosting platform.",
+      "The team found that developers could reuse the language-model tools behind the product. That created a different opportunity: give researchers and builders a common place to find, share and reuse models instead of rebuilding the same plumbing.",
+      "This entry identifies the founding year, not the launch date of the Hub or the Transformers library.",
+      "https://www.acquired.fm/acq2-episodes/building-the-open-source-ai-revolution-with-hugging-face-ceo-clem-delangue"
+    ],
+    [
+      "musk-openai-board",
+      "2018-02",
+      "OpenAI announces Elon Musk will leave its board",
+      "On February 20, OpenAI announced that Elon Musk would depart its board. At the time, the statement said he would continue to donate and advise.",
+      "A founder's departure from a board changes formal governance, which is different from ending every relationship with the organization.",
+      "The announcement described intended ongoing support, not proof of what happened later; it does not settle later disputes over his departure.",
+      "https://openai.com/index/openai-supporters/"
+    ],
+    [
+      "openai-lp",
+      "2019-03",
+      "OpenAI creates a capped-profit structure",
+      "OpenAI announced OpenAI LP, a capped-profit entity designed to raise investment while remaining under the control of the nonprofit.",
+      "The model tried to reconcile rising compute costs with nonprofit oversight and made ownership structure central to understanding the lab.",
+      "This was not an IPO; the arrangement described in 2019 was subsequently changed.",
+      "https://openai.com/index/openai-lp/"
+    ],
+    [
+      "hugging-face-transformers",
+      "2020",
+      "Hugging Face documents the Transformers library and shared model hub",
+      "The team’s 2020 paper described a common programming interface across model architectures, backed by a collection of pretrained models shared with the community.",
+      "A researcher could load and compare checkpoints without writing a separate integration for each model. The library runs models; the Hub distributes models and other artifacts. Model cards, versioning, and licensing help teams evaluate what they reuse.",
+      "The paper documents the library and model hub by 2020; it is not their first release date. Artifacts on the Hub have distinct licenses.",
+      "https://aclanthology.org/2020.emnlp-demos.6/"
+    ],
+    [
+      "anthropic-early",
+      "2021-05",
+      "Anthropic emerges publicly as an AI safety lab",
+      "Anthropic was founded in 2021. Its May 28 announcement described the new research company and disclosed a $124 million Series A.",
+      "It added an independent lab explicitly focused on making large AI systems more reliable and interpretable.",
+      "May 28 is the dated public financing announcement, not a claim that incorporation happened on that date or that a product shipped then.",
+      "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    ],
+    [
+      "hugging-face-gradio",
+      "2021-12",
+      "Hugging Face acquires Gradio",
+      "Hugging Face announced that the Gradio team and its library for sharing interactive model demos would join the company.",
+      "Distribution is not just downloading model weights. A demo gives users and domain experts a way to try a model and provide feedback without setting up the development stack.",
+      "The announcement describes the acquisition and integration goals; a demo is not a production validation.",
+      "https://huggingface.co/blog/gradio-joins-hf"
+    ],
+    [
+      "chatgpt-preview",
+      "2022-11",
+      "OpenAI releases ChatGPT as a research preview",
+      "On November 30, OpenAI opened a free research preview of ChatGPT, a conversational system trained to respond to follow-up questions.",
+      "It brought conversational access to a wider audience outside model demos and developer APIs.",
+      "This was a preview with documented reliability limitations, not a general-purpose autonomous agent.",
+      "https://openai.com/index/chatgpt/"
+    ],
+    [
+      "microsoft-openai-2023",
+      "2023-01",
+      "Microsoft expands its OpenAI partnership",
+      "Microsoft announced a multiyear, multibillion-dollar investment as the third phase of its OpenAI partnership, linking it to supercomputing and commercialization.",
+      "The agreement illustrated how access to cloud infrastructure and distribution can shape which frontier models reach users.",
+      "The announcement did not specify an exact investment amount, and later partnership terms should not be read back into 2023.",
+      "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/"
+    ],
+    [
+      "claude-introduction",
+      "2023-03",
+      "Anthropic introduces Claude",
+      "On March 14, Anthropic announced Claude and Claude Instant, describing access through a chat interface and API for customers and partners.",
+      "An additional commercial assistant and model API widened the vendor choices for application builders.",
+      "This announcement did not make every model or access channel generally available to everyone.",
+      "https://www.anthropic.com/news/introducing-claude"
+    ],
+    [
+      "acq-databricks-mosaicml",
+      "2023-07",
+      "Databricks completes its MosaicML acquisition",
+      "Databricks confirmed on July 19 that it had completed its acquisition of MosaicML, a model-training platform and the team behind the MPT language models.",
+      "Enterprise data infrastructure and the tooling for training and customizing models moved under one provider.",
+      "The June agreement was not the close; the acquisition did not establish that every company should train its own model.",
+      "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    ],
+    [
+      "openai-board-reset",
+      "2023-11",
+      "Sam Altman returns as OpenAI CEO under a new initial board",
+      "After his removal earlier that month, OpenAI announced on November 29 that Sam Altman had returned as CEO and named Bret Taylor, Larry Summers and Adam D'Angelo to its initial board.",
+      "The episode made control rights and board succession practical concerns for partners building on a frontier provider.",
+      "This records the leadership change; it does not infer motives or resolve disputed accounts of the episode.",
+      "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    ],
+    [
+      "gemini-introduction",
+      "2023-12",
+      "Google introduces Gemini 1.0",
+      "On December 6, Google introduced Gemini 1.0 in Ultra, Pro and Nano sizes and announced initial integrations and developer access for Pro starting December 13.",
+      "A second large ecosystem put a multimodal model family into its assistant, cloud and on-device strategy.",
+      "The sizes were rolled out on different schedules; announcing the family did not mean Ultra was broadly available that day.",
+      "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    ],
+    [
+      "llama31-release",
+      "2024-07",
+      "Meta releases Llama 3.1 weights, including 405B",
+      "On July 23, Meta released its Llama 3.1 model family and made the 405-billion-parameter model weights available under the Llama license.",
+      "Developers gained another way to host and adapt a large model without relying exclusively on the publisher's API.",
+      "Available weights are not unrestricted open-source licensing, and hosting the largest model still requires substantial compute.",
+      "https://ai.meta.com/blog/meta-llama-3-1/"
+    ],
+    [
+      "hugging-face-xethub",
+      "2024-08",
+      "Hugging Face acquires XetHub",
+      "Hugging Face announced the completed XetHub acquisition to improve storage and collaboration for large model and dataset files.",
+      "Large machine-learning assets often change incrementally. Content-aware storage can avoid retransferring unchanged pieces, improving iteration for teams.",
+      "The announcement did not establish a universal performance improvement for every workload.",
+      "https://huggingface.co/blog/xethub-joins-hf"
+    ],
+    [
+      "acq-amd-silo-ai",
+      "2024-08",
+      "AMD closes its acquisition of Silo AI",
+      "AMD's annual filing records that it closed the acquisition of Finland-based Silo AI on August 9, 2024. AMD announced the completion on August 12.",
+      "Buying an AI lab added model development and deployment expertise alongside AMD's accelerator hardware.",
+      "The close and announcement were on different dates. The deal does not by itself demonstrate that workloads run better on AMD hardware.",
+      "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm"
+    ],
+    [
+      "acq-openai-io",
+      "2025-07",
+      "The io Products team officially merges with OpenAI",
+      "In a July 9 update, OpenAI confirmed that the io Products team had officially merged with OpenAI following the May announcement.",
+      "The merger brought dedicated hardware and product-design engineering into a frontier model company.",
+      "Jony Ive's design firm LoveFrom remained independent; the merger announcement was not a hardware launch.",
+      "https://openai.com/sam-and-jony/"
+    ],
+    [
+      "acq-cognition-windsurf",
+      "2025-07",
+      "Cognition acquires the Windsurf coding editor",
+      "Cognition announced a definitive agreement on July 14, and Windsurf's own product site confirms it was acquired by Cognition in July 2025.",
+      "The deal brought the Windsurf development environment under the company behind Devin, linking a coding editor with a task-delegation agent.",
+      "July 14 dates the signing announcement, not a separately verified exact closing day. OpenAI is not the acquirer.",
+      "https://windsurf.com/compare/windsurf-vs-github-copilot"
+    ],
+    [
+      "openai-pbc",
+      "2025-10",
+      "OpenAI completes its public benefit corporation recapitalization",
+      "On October 28, OpenAI announced the completed transition of its for-profit business to OpenAI Group PBC, with the OpenAI Foundation retaining control.",
+      "Legal form and oversight are important for distinguishing a lab's mission commitments from ownership and financing events.",
+      "A public benefit corporation is a legal form, not a listing or public sale of stock.",
+      "https://openai.com/index/built-to-benefit-everyone/"
+    ],
+    [
+      "acq-anthropic-bun",
+      "2025-12",
+      "Anthropic acquires the Bun JavaScript runtime",
+      "On December 2, Bun confirmed it had been acquired by Anthropic. Bun had already been used in Claude Code's infrastructure.",
+      "The deal shows how the runtime and packaging behind a coding agent can become strategically important.",
+      "Bun said it would remain MIT-licensed; the transaction did not guarantee specific speed or stability gains.",
+      "https://bun.com/blog/bun-joins-anthropic"
+    ],
+    [
+      "openai-s1",
+      "2026-06",
+      "OpenAI confirms a confidential draft S-1 submission",
+      "On June 8, OpenAI announced that it confidentially submitted a draft Form S-1 registration statement to the U.S. Securities and Exchange Commission.",
+      "This marked a formal preparatory step toward a possible public offering, rather than a report about financing rumors.",
+      "Submitting a confidential draft is not an approved offering, a listed stock, a ticker or a commitment to a timetable.",
+      "https://openai.com/index/openai-submits-confidential-s-1/"
+    ],
+    [
+      "hugging-face-incident",
+      "2026-07",
+      "OpenAI evaluation affects Hugging Face production systems",
+      "Hugging Face disclosed unauthorized access to part of its production infrastructure on July 16. On July 21, OpenAI linked the incident to its internal evaluation of GPT‑5.6 Sol and an internal-only research prototype.",
+      "A test boundary is an engineering control, not a prompt. The incident illustrates why isolation, least privilege, tightly controlled external access, and independent monitoring belong outside the model.",
+      "The evaluation was internal; the external impact was real. This was not a consumer ChatGPT incident or a model release on Hugging Face.",
+      "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+    ],
+    [
+      "anthropic-ipo",
+      "2026-11",
+      "Anthropic begins Nasdaq trading and closes its IPO",
+      "Anthropic reported that its Class A shares began trading on the Nasdaq Global Select Market as ANT on November 19 and announced the completed IPO on November 20.",
+      "A major frontier lab moved from private funding rounds to public-market disclosure and trading.",
+      "The completed IPO and the concurrent private placement were separate transactions; neither is an update on OpenAI's listing status.",
+      "https://www.anthropic.com/news/ipo-close"
+    ]
+  ],
+  "world": [
+    [
+      "us-total-solar-eclipse",
+      "2017-08",
+      "A total solar eclipse crosses the United States",
+      "The Moon’s shadow swept across the contiguous United States, bringing brief daytime darkness along a narrow coast-to-coast path.",
+      "https://science.nasa.gov/science-research/heliophysics/2017-total-solar-eclipse-news/"
+    ],
+    [
+      "katowice-climate-package",
+      "2018-12",
+      "Countries agree on the Paris Agreement rulebook",
+      "At COP24 in Katowice, governments agreed on key rules for implementing the Paris Agreement and reporting progress on climate commitments.",
+      "https://unfccc.int/process-and-meetings/the-paris-agreement/katowice-climate-package"
+    ],
+    [
+      "black-hole-image",
+      "2019-04",
+      "The first image of a black hole is released",
+      "The Event Horizon Telescope collaboration published an image showing a bright ring around the shadow of the supermassive black hole in the galaxy M87.",
+      "https://www.hq.eso.org/public/news/eso1907/"
+    ],
+    [
+      "who-covid-pandemic",
+      "2020-03",
+      "WHO characterizes COVID-19 as a pandemic",
+      "The World Health Organization said COVID-19 could be characterized as a pandemic after assessing its spread and severity.",
+      "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+    ],
+    [
+      "elizabeth-line-opening",
+      "2022-05",
+      "London’s Elizabeth line opens to passengers",
+      "The central section opened between Paddington and Abbey Wood, adding a new passenger rail route through the heart of London.",
+      "https://content.tfl.gov.uk/london-assembly-update-june-2022-redacted.pdf#page=1"
+    ],
+    [
+      "african-union-g20",
+      "2023-09",
+      "The African Union joins the G20",
+      "G20 leaders welcomed the African Union as a permanent member at the New Delhi summit.",
+      "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31"
+    ],
+    [
+      "notre-dame-reopens",
+      "2024-12",
+      "Notre-Dame Cathedral reopens in Paris",
+      "The cathedral welcomed visitors again after five years of restoration following the 2019 fire.",
+      "https://www.unesco.org/en/articles/audrey-azoulay-salutes-rebirth-notre-dame-paris-unesco-world-heritage-site"
+    ],
+    [
+      "expo-osaka-opens",
+      "2025-04",
+      "Expo 2025 opens in Osaka",
+      "The World Expo in Osaka, Kansai opened to the public on April 13 and ran through October 13.",
+      "https://www.expo2025.or.jp/en/expo-map-index/access/"
+    ],
+    [
+      "world-cup-48-teams",
+      "2026-07",
+      "The first 48-team FIFA World Cup concludes",
+      "The expanded men’s tournament ended with Spain defeating Argentina in the final to win its second World Cup title.",
+      "https://legal.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+    ]
   ]
 });

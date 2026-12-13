@@ -5,19 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="An interactive, source-backed history of agentic engineering, from language models to reliable systems that act.">
 <title>Agentic Engineering Atlas</title>
-<link rel="stylesheet" href="atlas.css">
-<script defer src="atlas-data.js"></script>
-<script defer src="atlas.js"></script>
+<script>
+try {const t=localStorage.getItem('agentic-atlas-theme'); if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;} catch {}
+</script>
+<link rel="stylesheet" href="atlas.css?v=2">
+<script defer src="atlas-data.js?v=2"></script>
+<script defer src="atlas.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" id="top"><div class="wrap top-inner">
 <a href="#top" class="wordmark"><span class="mark" aria-hidden="true">✳</span> Agentic Engineering Atlas</a>
-<nav aria-label="Atlas navigation"><a href="#foundations">Foundations</a><a href="#history">History</a><a href="#practice">Field guide</a><a href="#labs">Labs</a></nav>
+<nav aria-label="Atlas navigation"><a href="#foundations">Foundations</a><a href="#history">History</a><a href="#practice">Field guide</a><a href="#labs">Labs</a><button type="button" id="theme" class="theme-toggle" aria-label="Switch theme">Theme: System</button></nav>
 </div></header>
 <main id="main">
 <section class="hero wrap" aria-labelledby="title">
-<div><p class="overline">A history and field guide · 2017–2026</p>
+<div><p class="overline">A history and field guide · 2016–2026</p>
 <h1 id="title">Agentic Engineering Atlas</h1>
 <p class="lede">A language model writes an answer. An agent can take an action, inspect what happened, and decide what to do next. This atlas follows the engineering that makes that loop reliable.</p>
 <div class="hero-actions"><a class="button primary" href="#history">Explore the timeline <span aria-hidden="true">↘</span></a><a class="button secondary" href="#labs">Play a worked example</a></div>
@@ -30,13 +33,14 @@
 </section>
 <div class="wrap layout">
 <section class="part" id="foundations" aria-labelledby="foundation-title"><p class="overline">01 / The short version</p><h2 id="foundation-title">Before agents: eight foundations</h2><p class="section-intro">Start at the language model. This is just enough history to understand what changes when you give a model tools.</p><ol id="foundation-list" class="foundation-list"></ol></section>
-<section class="part" id="history" aria-labelledby="history-title"><p class="overline">02 / Zoom in</p><h2 id="history-title">How agents became an engineering problem</h2><p class="section-intro">Filter the timeline by theme. Each milestone separates what the source introduced, what you can reuse, and what the evidence does not establish.</p>
-<div class="filters" role="search" aria-label="Filter historical milestones"><label for="search">Search history <input type="search" id="search" placeholder="e.g. tool calls, evals, MCP"></label><label for="category">Theme <select id="category"><option value="">All themes</option></select></label><button type="button" class="clear" id="clear">Clear filters</button></div>
+<section class="part" id="history" aria-labelledby="history-title"><p class="overline">02 / Three parallel tracks</p><h2 id="history-title">Timeline</h2><p class="section-intro">Read engineering milestones alongside industry news and events happening in the wider world. Open a card for the source and the distinction between evidence and interpretation.</p>
+<div class="track-switches" role="group" aria-label="Timeline track"><button type="button" data-track="" aria-pressed="true">All tracks</button><button type="button" data-track="engineering" aria-pressed="false">Engineering</button><button type="button" data-track="industry" aria-pressed="false">Industry news</button><button type="button" data-track="world" aria-pressed="false">World &amp; culture</button></div>
+<div class="filters" role="search" aria-label="Filter historical milestones"><label for="search">Search all tracks <input type="search" id="search" placeholder="e.g. Hugging Face, MCP, 2026"></label><label for="year">Year <select id="year"><option value="">All years</option></select></label><label for="category">Engineering theme <select id="category"><option value="">All themes</option></select></label><button type="button" class="clear" id="clear">Clear filters</button></div>
 <p id="history-status" role="status" class="meta"></p><div id="timeline" class="timeline"></div>
 </section>
 <section class="part" id="practice" aria-labelledby="practice-title"><p class="overline">03 / Build with judgment</p><h2 id="practice-title">The engineering field guide</h2><p class="section-intro">Choose the simplest architecture that can meet the task. Each pattern includes a concrete design decision and a way to test it.</p><div id="patterns" class="patterns"></div></section>
-<section class="part" id="labs" aria-labelledby="labs-title"><p class="overline">04 / Teach it</p><h2 id="labs-title">Worked examples</h2><p class="section-intro">Play a scenario or pause between steps to ask what should happen next. Every scenario is a browser-only simulation. Nothing calls a live tool or sends data.</p>
-<div class="lab"><label for="lab-picker">Choose a scenario</label><select id="lab-picker"></select><div id="lab-stage" role="status" aria-atomic="true"><p id="phase" class="overline"></p><h3 id="lab-heading"></h3><pre id="lab-state"></pre><p id="lab-note"></p></div><div class="lab-controls"><button type="button" id="play" class="primary">Play</button><button type="button" id="previous">Previous</button><button type="button" id="next">Next</button><button type="button" id="reset">Reset</button></div><progress id="progress" aria-label="Scenario progress"></progress><p id="motion-note" class="meta" hidden>Reduced motion is enabled. Use Previous and Next to step manually.</p></div>
+<section class="part" id="labs" aria-labelledby="labs-title"><p class="overline">04 / Teach it</p><h2 id="labs-title">Worked examples</h2><p class="section-intro">Play a scenario or pause between steps to ask what should happen next. Use the step counter to preview where you are. Every scenario is a browser-only simulation. Nothing calls a live tool or sends data.</p>
+<div class="lab"><label for="lab-picker">Choose a scenario</label><select id="lab-picker"></select><div id="lab-stage" role="status" aria-atomic="true"><p id="phase" class="overline"></p><h3 id="lab-heading"></h3><pre id="lab-state"></pre><p id="lab-note"></p></div><div class="lab-controls"><button type="button" id="play" class="primary">Play</button><button type="button" id="previous">Previous</button><button type="button" id="next">Next</button><button type="button" id="reset">Reset</button></div><div class="progress-row"><progress id="progress" aria-label="Scenario progress"></progress><span id="step-count" aria-hidden="true"></span></div><p id="motion-note" class="meta" hidden>Reduced motion is enabled. Use Previous and Next to step manually.</p></div>
 </section>
 </div>
 </main>
